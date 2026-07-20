@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -rn \"contourArea\\\\|minEnclosingCircle\" /opt/homebrew/Cellar/opencv/5.0.0/include/opencv4/opencv2/imgproc.hpp | head -20)",
+      "Read(//opt/homebrew/Cellar/opencv/5.0.0/include/opencv4/opencv2/**)"
+    ]
+  }
+}

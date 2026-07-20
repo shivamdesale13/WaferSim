@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/shivamdesale/Documents/Projects/WaferSim/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/Cellar/opencv/5.0.0/include/opencv5 -std=gnu++17 -arch arm64 -o CMakeFiles/wafersim.dir/src/main.cpp.o -c /Users/shivamdesale/Documents/Projects/WaferSim/src/main.cpp",
+  "file": "/Users/shivamdesale/Documents/Projects/WaferSim/src/main.cpp",
+  "output": "CMakeFiles/wafersim.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/shivamdesale/Documents/Projects/WaferSim/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/Cellar/opencv/5.0.0/include/opencv5 -std=gnu++17 -arch arm64 -o CMakeFiles/wafersim.dir/src/WaferGenerator.cpp.o -c /Users/shivamdesale/Documents/Projects/WaferSim/src/WaferGenerator.cpp",
+  "file": "/Users/shivamdesale/Documents/Projects/WaferSim/src/WaferGenerator.cpp",
+  "output": "CMakeFiles/wafersim.dir/src/WaferGenerator.cpp.o"
+},
+{
+  "directory": "/Users/shivamdesale/Documents/Projects/WaferSim/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/Cellar/opencv/5.0.0/include/opencv5 -std=gnu++17 -arch arm64 -o CMakeFiles/wafersim.dir/src/SensorModel.cpp.o -c /Users/shivamdesale/Documents/Projects/WaferSim/src/SensorModel.cpp",
+  "file": "/Users/shivamdesale/Documents/Projects/WaferSim/src/SensorModel.cpp",
+  "output": "CMakeFiles/wafersim.dir/src/SensorModel.cpp.o"
+},
+{
+  "directory": "/Users/shivamdesale/Documents/Projects/WaferSim/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/Cellar/opencv/5.0.0/include/opencv5 -std=gnu++17 -arch arm64 -o CMakeFiles/wafersim.dir/src/DefectDetector.cpp.o -c /Users/shivamdesale/Documents/Projects/WaferSim/src/DefectDetector.cpp",
+  "file": "/Users/shivamdesale/Documents/Projects/WaferSim/src/DefectDetector.cpp",
+  "output": "CMakeFiles/wafersim.dir/src/DefectDetector.cpp.o"
+}
+]

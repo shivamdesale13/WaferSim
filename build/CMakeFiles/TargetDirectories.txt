@@ -1,0 +1,3 @@
+/Users/shivamdesale/Documents/Projects/WaferSim/build/CMakeFiles/wafersim.dir
+/Users/shivamdesale/Documents/Projects/WaferSim/build/CMakeFiles/edit_cache.dir
+/Users/shivamdesale/Documents/Projects/WaferSim/build/CMakeFiles/rebuild_cache.dir
